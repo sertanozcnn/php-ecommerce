@@ -1,0 +1,38 @@
+<?php declare(strict_types=1);
+return [
+    'admin_login_title' => 'Admin Panel Girişi',
+    'email_address' => 'E-posta Adresi',
+    'password' => 'Şifre',
+    'login' => 'Giriş Yap',
+    'forget_password' => 'Şifremi Unuttum?',
+    'forget_password_title' => 'Şifre Sıfırlama',
+    'submit' => 'Gönder',
+    'back_to_login' => 'Giriş Sayfasına Dön',
+    'email_empty' => 'E-posta boş olamaz',
+    'email_invalid' => 'Geçersiz e-posta',
+    'email_not_found' => 'E-posta bulunamadı',
+    'password_empty' => 'Şifre boş bırakılamaz.',
+    'reset_link_sent' => 'Şifre sıfırlama linki e-posta adresinize gönderildi.',
+    'reset_password_title' => 'Şifreyi Sıfırla',
+    'new_password' => 'Yeni Şifre',
+    'retype_password' => 'Şifreyi Tekrar Gir',
+    'passwords_mismatch' => 'Şifreler eşleşmiyor',
+    'invalid_token' => 'Token geçersiz, süresi dolmuş veya maksimum deneme sayısına ulaşıldı.',
+    'csrf_invalid' => 'CSRF token geçersiz.',
+    'password_reset_success' => 'Şifreniz başarıyla sıfırlandı.',
+
+    // Edit Profile
+    'edit_profile_title' => 'Profili Düzenle',
+    'full_name' => 'Ad Soyad',
+    'email' => 'E-posta',
+    'password_optional' => 'Şifre ',
+    'retype_password' => 'Şifreyi Tekrar Gir',
+    'update' => 'Güncelle',
+    'choose_file' => 'Dosya Seç',
+    'full_name_empty' => 'Ad Soyad boş olamaz',
+    'profile_update_success' => 'Profil bilgileri başarıyla güncellendi.',
+    'password_mismatch' => 'Şifreler eşleşmiyor.',
+    'photo_upload_error' => 'Fotoğraf yüklenemedi. Lütfen klasör izinlerini kontrol edin.',
+    'file_size_error' => 'Dosya boyutu 2MB’dan büyük olamaz.',
+    'invalid_file_type' => 'Geçersiz dosya türü. Lütfen JPG, PNG veya GIF formatında bir dosya yükleyin.'
+];

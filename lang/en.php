@@ -1,0 +1,38 @@
+<?php declare(strict_types=1);
+return [
+    'admin_login_title' => 'Admin Panel Login',
+    'email_address' => 'Email Address',
+    'password' => 'Password',
+    'login' => 'Login',
+    'forget_password' => 'Forget Password?',
+    'forget_password_title' => 'Reset Password',
+    'submit' => 'Submit',
+    'back_to_login' => 'Back To Login Page',
+    'email_empty' => 'Email can not be empty',
+    'email_invalid' => 'Email is invalid',
+    'email_not_found' => 'Email is not found in our system',
+    'password_empty'    => 'Password can not be empty.',
+    'reset_link_sent' => 'Please check your email for the password reset link.',
+    'reset_password_title' => 'Reset Password',
+    'new_password' => 'New Password',
+    'retype_password' => 'Retype Password',
+    'passwords_mismatch' => 'Passwords do not match',
+    'invalid_token' => 'Token is invalid, expired, or max attempts reached.',
+    'csrf_invalid' => 'Invalid CSRF token.',
+    'password_reset_success' => 'Your password has been successfully reset.',
+
+    // Edit Profile
+    'edit_profile_title' => 'Edit Profile',
+    'full_name' => 'Full Name',
+    'email' => 'Email',
+    'password_optional' => 'Password',
+    'retype_password' => 'Retype Password',
+    'update' => 'Update',
+    'choose_file' => 'Choose File',
+    'full_name_empty' => 'Full Name can not be empty',
+    'profile_update_success' => 'Profile information has been successfully updated.',
+    'password_mismatch' => 'Passwords do not match.',
+    'photo_upload_error' => 'Photo could not be uploaded. Please check the folder permissions.',
+    'file_size_error' => 'File size must not exceed 2MB.',
+    'invalid_file_type' => 'Invalid file type. Please upload a file in JPG, PNG, or GIF format.'
+];
